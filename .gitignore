@@ -1,0 +1,31 @@
+# Data files (don't push large datasets)
+*.csv
+*.tsv
+*.h5
+*.rds
+data/
+raw_data/
+
+# Model files (too large)
+*.pkl
+*.joblib
+*.h5
+*.pt
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+venv/
+env/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# System
+.DS_Store
+Thumbs.db
